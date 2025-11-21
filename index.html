@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Torrent Chat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles.css" type="text/css" />
+  </head>
+
+  <body>
+    <div class="chat-container">
+      <div class="header">
+        <h1>Torrent Chat</h1>
+      </div>
+
+      <!-- <CHANGE> Restructured HTML for better semantics and styling -->
+      <div id="loginArea">
+        <input id="username" type="text" placeholder="Enter username..." />
+        <button id="connectBtn">Connect</button>
+      </div>
+
+      <div id="chatArea" style="display: none">
+        <div id="onlineUsers">
+          <b>Online:</b> <span id="userCount">(none)</span>
+        </div>
+
+        <div id="messages"></div>
+        <div id="typing"></div>
+
+        <div class="input-section">
+          <input
+            id="messageInput"
+            type="text"
+            placeholder="Type message..."
+            disabled
+          />
+          <button id="sendBtn" disabled>Send</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./src/index.js"></script>
+  </body>
+</html>
